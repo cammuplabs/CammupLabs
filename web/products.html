@@ -170,7 +170,7 @@
     }
     .prod-screenshot {
       width: 200px; height: auto; display: block;
-      border-radius: 20px;
+      border-radius: 16px;
       box-shadow: 0 8px 24px rgba(0,0,0,0.16), 0 2px 6px rgba(0,0,0,0.08);
     }
     .prod-tags { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
@@ -298,6 +298,8 @@
     .kr { font-family: 'EliceDigitalBaeum', sans-serif; }
   </style>
   <link rel="stylesheet" href="a11y.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="products.css">
 </head>
 <body>
 
@@ -356,6 +358,12 @@
         <span class="en">What's live, what's in development, and what's next.</span>
         <span class="kr">지금 출시된 제품, 개발 중인 제품, 그리고 연구 중인 다음 단계.</span>
       </p>
+      <nav class="pg-jump" aria-label="Products">
+        <a href="#talkbingo">TalkBingo</a>
+        <a href="#debate"><span class="en">Classroom Debate</span><span class="kr">교실 토론</span></a>
+        <a href="#emphago">emphago</a>
+        <a href="#hardware"><span class="en">Community Hardware</span><span class="kr">커뮤니티 하드웨어</span></a>
+      </nav>
     </div>
   </section>
 
@@ -393,9 +401,13 @@
               <div class="prod-feat-label"><span class="en">Players</span><span class="kr">인원</span></div>
               <div class="prod-feat-val"><span class="en">Up to 5</span><span class="kr">최대 5명</span></div>
             </div>
+            <div class="prod-feat">
+              <div class="prod-feat-label"><span class="en">Operated by</span><span class="kr">운영</span></div>
+              <div class="prod-feat-val"><span class="en">CAMMUP Co., Ltd. (Korea)</span><span class="kr">(주)캠업 (대한민국)</span></div>
+            </div>
           </div>
           <div class="prod-actions">
-            <a href="https://apps.apple.com/ca/app/talkbingo/id6759347728" target="_blank" rel="noopener" class="btn-dark">
+            <a href="https://apps.apple.com/app/talkbingo/id6759347728" target="_blank" rel="noopener" class="btn-dark">
               <span class="en">App Store →</span>
               <span class="kr">App Store →</span>
             </a>
@@ -410,15 +422,52 @@
           </div>
         </div>
         <div class="prod-card-visual">
-          <img src="images/talkbingo-2-en.jpg" alt="TalkBingo 2.0 game screen: three players around a 4 by 4 bingo board" class="prod-screenshot en" width="594" height="1259">
-          <img src="images/talkbingo-2-kr.jpg" alt="TalkBingo 2.0 게임 화면: 세 명이 함께하는 4×4 빙고판" class="prod-screenshot kr" width="594" height="1259">
+          <img src="images/tb2-02-en.jpg" alt="TalkBingo: Balance + bingo" class="prod-screenshot en" width="480" height="1043">
+          <img src="images/tb2-02-kr.jpg" alt="톡빙고: 밸런스+빙고: 같은 답으로 빙고 완성" class="prod-screenshot kr" width="480" height="1043">
+        </div>
+      </div>
+      <div class="tb-block">
+        <h3><span class="en">How to play</span><span class="kr">플레이 방법</span></h3>
+        <ol class="steps">
+          <li><strong><span class="en">Pick a pack</span><span class="kr">질문 팩 고르기</span></strong><span class="en">Choose a public question pack or make your own.</span><span class="kr">공개 질문 팩을 고르거나 직접 만듭니다.</span></li>
+          <li><strong><span class="en">Gather up to 5</span><span class="kr">최대 5명 모이기</span></strong><span class="en">Show the QR code. Friends join on their own phones, on the web or in the app.</span><span class="kr">QR 코드를 보여주면 각자 폰의 웹이나 앱으로 참여합니다.</span></li>
+          <li><strong><span class="en">Match and bingo</span><span class="kr">통하면 빙고</span></strong><span class="en">Answer the same question at once. Matching answers win squares, and the first line wins.</span><span class="kr">같은 질문에 동시에 답하고, 같은 답이면 칸을 얻습니다. 먼저 줄을 완성하면 승리!</span></li>
+        </ol>
+      </div>
+      <div class="tb-block">
+        <h3><span class="en">Inside TalkBingo 2.0</span><span class="kr">TalkBingo 2.0 둘러보기</span></h3>
+        <div class="shots">
+          <figure>
+            <img src="images/tb2-01-en.jpg" alt="TalkBingo: Closer through this-or-that" class="en" width="480" height="1043" loading="lazy">
+            <img src="images/tb2-01-kr.jpg" alt="톡빙고: 밸런스 질문으로 가까워지는 우리" class="kr" width="480" height="1043" loading="lazy">
+          </figure>
+          <figure>
+            <img src="images/tb2-03-en.jpg" alt="TalkBingo: Mini games" class="en" width="480" height="1043" loading="lazy">
+            <img src="images/tb2-03-kr.jpg" alt="톡빙고: 미니 게임으로 잠긴 칸 획득" class="kr" width="480" height="1043" loading="lazy">
+          </figure>
+          <figure>
+            <img src="images/tb2-04-en.jpg" alt="TalkBingo: Chemistry with friends" class="en" width="480" height="1043" loading="lazy">
+            <img src="images/tb2-04-kr.jpg" alt="톡빙고: 친구와의 케미: 최대 5명, 답변 궁합" class="kr" width="480" height="1043" loading="lazy">
+          </figure>
+          <figure>
+            <img src="images/tb2-05-en.jpg" alt="TalkBingo: All kinds of topics" class="en" width="480" height="1043" loading="lazy">
+            <img src="images/tb2-05-kr.jpg" alt="톡빙고: 다양한 주제의 밸런스 질문" class="kr" width="480" height="1043" loading="lazy">
+          </figure>
+          <figure>
+            <img src="images/tb2-06-en.jpg" alt="TalkBingo: Make your own pack" class="en" width="480" height="1043" loading="lazy">
+            <img src="images/tb2-06-kr.jpg" alt="톡빙고: 나만의 질문팩 만들기" class="kr" width="480" height="1043" loading="lazy">
+          </figure>
+          <figure>
+            <img src="images/tb2-07-en.jpg" alt="TalkBingo: Decorate your cover" class="en" width="480" height="1043" loading="lazy">
+            <img src="images/tb2-07-kr.jpg" alt="톡빙고: 썸네일 꾸미기" class="kr" width="480" height="1043" loading="lazy">
+          </figure>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Debate Platform -->
-  <section class="sec-product">
+  <section id="debate" class="sec-product">
     <div class="sec-product-inner">
       <p class="sec-tag"><span class="en">02 / CLASSROOM DEBATE PLATFORM</span><span class="kr">02 / 교실 토론 플랫폼</span></p>
       <div class="prod-card-large card-navy">
@@ -464,11 +513,35 @@
           </div>
         </div>
       </div>
+      <div id="emphago" class="prod-card-large card-navy" style="margin-top:24px;">
+        <div class="prod-acc navy"></div>
+        <div class="prod-card-body">
+          <div class="prod-tags">
+            <span class="prod-tag">Education</span>
+            <span class="prod-tag"><span class="en">North America</span><span class="kr">북미</span></span>
+            <span class="prod-tag live-tag"><span class="en">PUBLIC</span><span class="kr">공개</span></span>
+            <span class="prod-tag dev-tag"><span class="en">IN DEVELOPMENT</span><span class="kr">개발중</span></span>
+          </div>
+          <h2 class="prod-name">emphago</h2>
+          <p class="prod-desc">
+            <span class="en">An educational game that turns any lesson into a team debate on a bingo board. Students join with a code and a nickname, with no student accounts. It is already public at emphago.ca and still in development. Our Canadian company is building it while researching the North American market.</span>
+            <span class="kr">어떤 수업이든 빙고판 위의 팀 토론 게임으로 바꾸는 교육용 게임입니다. 학생은 계정 없이 코드와 닉네임으로 참여합니다. 현재 emphago.ca에 공개되어 있으며 계속 개발 중입니다. 캐나다 법인이 북미 시장을 연구하며 만들고 있습니다.</span>
+          </p>
+          <ol class="steps">
+            <li><strong><span class="en">Prepare the lesson</span><span class="kr">수업 준비</span></strong><span class="en">The teacher turns any lesson into debate questions.</span><span class="kr">교사가 수업 내용을 토론 질문으로 준비합니다.</span></li>
+            <li><strong><span class="en">Join with a code</span><span class="kr">코드로 참여</span></strong><span class="en">Students join with a code and a nickname. No student accounts.</span><span class="kr">학생은 계정 없이 코드와 닉네임으로 들어옵니다.</span></li>
+            <li><strong><span class="en">Debate in teams</span><span class="kr">팀 토론</span></strong><span class="en">Teams debate on a bingo board and take the game.</span><span class="kr">팀이 빙고판 위에서 토론하며 승부를 겨룹니다.</span></li>
+          </ol>
+          <div class="prod-actions">
+            <a href="https://emphago.ca/" target="_blank" rel="noopener" class="btn-dark">emphago.ca →</a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- Community Hardware -->
-  <section class="sec-product">
+  <section id="hardware" class="sec-product">
     <div class="sec-product-inner">
       <p class="sec-tag"><span class="en">03 / COMING NEXT</span><span class="kr">03 / 다음 단계</span></p>
       <div class="prod-card-large card-sage">
@@ -515,8 +588,16 @@
         </svg>
       </a>
       <div class="footer-right">
-        <div class="footer-copy">© 2026 CAMMUPLABS, Inc.</div>
+        <div class="footer-copy">© 2026 CAMMUPLABS Ltd.</div>
         <div class="footer-tag">Human Interaction Platform</div>
+      </div>
+      <div class="co-addr en">
+        <address><strong>CAMMUPLABS Ltd. · Canada · North America research, emphago</strong>1025 King Street East, Unit 107 (#3109), Cambridge, Ontario N3H 3P5</address>
+        <address><strong>CAMMUP Co., Ltd. · Korea · Operates TalkBingo</strong>Room 441, 3F, 206 Jinnam-ro, Nam-gu, Busan</address>
+      </div>
+      <div class="co-addr kr">
+        <address><strong>CAMMUPLABS Ltd. · 캐나다 법인 · 북미 시장 연구, emphago 개발</strong>1025 King Street East, Unit 107 (#3109), Cambridge, Ontario N3H 3P5</address>
+        <address><strong>(주)캠업 · 한국 법인 · 톡빙고 운영</strong>부산광역시 남구 진남로 206, 3층 441호</address>
       </div>
     </div>
   </footer>

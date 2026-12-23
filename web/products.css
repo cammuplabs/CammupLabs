@@ -1,0 +1,26 @@
+/* Products page: jump links, how-to steps, screenshot gallery */
+.pg-jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+.pg-jump a {
+  padding: 10px 20px; border-radius: 100px; border: 1px solid rgba(33,28,25,0.25);
+  background: rgba(253,247,241,0.7); color: #211C19; font-size: 13px; font-weight: 500; text-decoration: none;
+}
+.pg-jump a:hover { border-color: #211C19; }
+
+.tb-block { margin-top: 56px; color: #fff; }
+.tb-block h3 { font-family: 'Anta', 'Alexandria', sans-serif; font-weight: 400; font-size: clamp(22px, 2.4vw, 32px); margin-bottom: 24px; }
+
+.steps { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: step; }
+.steps li { counter-increment: step; padding: 24px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.14); font-size: 14px; line-height: 1.7; color: rgba(255,255,255,0.72); }
+.steps li::before { content: counter(step, decimal-leading-zero); display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #FF3D75; margin-bottom: 10px; }
+.steps strong { display: block; color: #fff; font-size: 16px; margin-bottom: 4px; }
+.prod-card-body .steps { margin-bottom: 28px; }
+.prod-card-body .steps li { border-color: #D5DDEF; background: #fff; color: #6B6159; }
+.prod-card-body .steps li::before { color: #4A6BB5; }
+.prod-card-body .steps strong { color: #211C19; }
+
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 900px; }
+.shots figure { text-align: center; }
+.shots img { width: 100%; height: auto; border-radius: 18px; }
+
+@media (max-width: 1023px) { .shots { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 767px) { .steps { grid-template-columns: 1fr; } }

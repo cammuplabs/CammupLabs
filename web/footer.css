@@ -1,0 +1,27 @@
+/* Company addresses: page footers and the contact page */
+.co-addr { display: flex; flex-wrap: wrap; gap: 8px 32px; font-size: 11px; line-height: 1.6; color: #6B6159; }
+.co-addr address { font-style: normal; }
+.co-addr strong { display: block; color: #211C19; font-weight: 600; }
+
+footer .footer-inner { flex-wrap: wrap; row-gap: 20px; }
+footer .footer-inner .co-addr { width: 100%; padding-top: 20px; border-top: 1px solid #EDE5DB; }
+
+.ct-right .co-addr { margin-top: 24px; flex-direction: column; gap: 16px; font-size: 13px; }
+
+/* Home: the fixed footer grows to hold the addresses */
+#site-footer { height: auto; }
+#site-footer #footer-inner { height: 48px; }
+#site-footer .co-addr { max-width: 1440px; margin: 0 auto; padding: 0 80px 10px; }
+#hero-layout { bottom: 104px; }
+@media (max-width: 1023px) { #site-footer .co-addr { padding: 0 24px 10px; } }
+@media (max-width: 600px) {
+  #site-footer .co-addr { gap: 6px; font-size: 10px; line-height: 1.45; padding: 0 16px 8px; }
+  #hero-layout { bottom: 148px; }
+  #hero-headline { margin-bottom: 8px; }
+  #sphere-zone { height: clamp(48px, 12vh, 200px); }
+  #hero-chips-pad { height: 8px; }
+  .hero-chips { gap: 6px; }
+}
+
+.co-addr.kr, body.is-kr .co-addr.en { display: none; }
+body.is-kr div.co-addr.kr { display: flex; }
