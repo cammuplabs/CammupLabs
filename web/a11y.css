@@ -31,3 +31,6 @@ a:focus-visible, button:focus-visible, [tabindex="0"]:focus-visible {
 
 /* Easier to tap language switch */
 #lang-btn { min-height: 44px; min-width: 56px; justify-content: center; }
+
+/* Korean: wrap between words, not inside them */
+body.is-kr { word-break: keep-all; overflow-wrap: break-word; }
