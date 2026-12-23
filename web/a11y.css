@@ -28,3 +28,6 @@ a:focus-visible, button:focus-visible, [tabindex="0"]:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Easier to tap language switch */
+#lang-btn { min-height: 44px; min-width: 56px; justify-content: center; }

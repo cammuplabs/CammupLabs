@@ -318,11 +318,13 @@
     @font-face {
       font-family: 'EliceDigitalBaeum';
       src: url('fonts/EliceDigitalBaeum_Regular.ttf') format('truetype');
+      unicode-range: U+0000-2013, U+2015-10FFFF;
       font-weight: 400; font-style: normal; font-display: swap;
     }
     @font-face {
       font-family: 'EliceDigitalBaeum';
       src: url('fonts/EliceDigitalBaeum_Bold.ttf') format('truetype');
+      unicode-range: U+0000-2013, U+2015-10FFFF;
       font-weight: 700; font-style: normal; font-display: swap;
     }
     .kr { font-family: 'EliceDigitalBaeum', sans-serif; }
@@ -404,7 +406,7 @@
 
   <!-- headline: above sphere -->
   <div id="hero-headline">
-    <h1 class="hero-hl">We build the technology<br>of questions.</h1>
+    <h1 class="hero-hl"><span class="en">We build the technology<br>of questions.</span><span class="kr">우리는 질문의 기술을<br>만듭니다.</span></h1>
   </div>
 
   <!-- sphere zone: flex:2 spacer — sphere canvas renders behind this -->
@@ -423,27 +425,16 @@
 
 <!-- ══ FOOTER ════════════════════════════════════════════════════ -->
 <footer id="site-footer">
-  <div id="footer-inner">
-    <div class="footer-legal">
-      <span>© 2026 CAMMUPLABS LTD.</span>
-      <span class="footer-sep hide-mobile">·</span>
-      <span class="hide-mobile">Incorporated in Canada</span>
-      <span class="footer-sep hide-mobile">·</span>
-      <a href="mailto:contact@cammuplabs.com" class="hide-mobile">contact@cammuplabs.com</a>
+    <div class="co-addr en">
+      <address>CAMMUPLABS Ltd. · 1025 King Street East, Unit 107 (#3109), Cambridge, ON N3H 3P5, Canada</address>
+      <address>CAMMUP Co., Ltd. · Room 441, 3F, 206 Jinnam-ro, Nam-gu, Busan, Korea</address>
+      <a href="mailto:contact@cammuplabs.com">contact@cammuplabs.com</a>
     </div>
-    <a href="https://talkbingo.app/" target="_blank" rel="noopener" class="footer-talkbingo">
-      <div class="footer-talkbingo-dot" aria-hidden="true"></div>
-      <span class="footer-talkbingo-label">TalkBingo →</span>
-    </a>
-  </div>
-  <div class="co-addr en">
-    <address><strong>CAMMUPLABS Ltd. · Canada · North America research, emphago</strong>1025 King Street East, Unit 107 (#3109), Cambridge, Ontario N3H 3P5</address>
-    <address><strong>CAMMUP Co., Ltd. · Korea · Operates TalkBingo</strong>Room 441, 3F, 206 Jinnam-ro, Nam-gu, Busan</address>
-  </div>
-  <div class="co-addr kr">
-    <address><strong>CAMMUPLABS Ltd. · 캐나다 법인 · 북미 시장 연구, emphago 개발</strong>1025 King Street East, Unit 107 (#3109), Cambridge, Ontario N3H 3P5</address>
-    <address><strong>(주)캠업 · 한국 법인 · 톡빙고 운영</strong>부산광역시 남구 진남로 206, 3층 441호</address>
-  </div>
+    <div class="co-addr kr">
+      <address>CAMMUPLABS Ltd. · 1025 King Street East, Unit 107 (#3109), Cambridge, ON N3H 3P5, Canada</address>
+      <address>(주)캠업 · 부산광역시 남구 진남로 206, 3층 441호</address>
+      <a href="mailto:contact@cammuplabs.com">contact@cammuplabs.com</a>
+    </div>
 </footer>
 
 <!-- ══ THREE.JS ════════════════════════════════════════════════════ -->

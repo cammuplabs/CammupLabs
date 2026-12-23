@@ -11,9 +11,18 @@
   skip.href = '#main';
   body.prepend(skip);
 
+  const titles = {
+    'index.html': '질문의 기술을 만듭니다', 'about.html': '회사소개', 'vision.html': '비전',
+    'products.html': '제품', 'contact.html': '문의하기',
+  };
+  const page = location.pathname.split('/').pop() || 'index.html';
+  const enTitle = document.title;
+  const krTitle = titles[page] && (page === 'index.html' ? 'CAMMUPLABS — ' + titles[page] : titles[page] + ' — CAMMUPLABS');
+
   function syncLang() {
     const kr = body.classList.contains('is-kr');
     document.documentElement.lang = kr ? 'ko' : 'en';
+    document.title = kr && krTitle ? krTitle : enTitle;
     skip.textContent = kr ? '본문 바로가기' : 'Skip to content';
     if (langBtn) langBtn.setAttribute('aria-label', kr ? 'KR, 영어로 전환 (EN)' : 'EN, switch to Korean (KR)');
     if (burger) burger.setAttribute('aria-label', kr ? '메뉴' : 'Menu');
@@ -22,6 +31,16 @@
   }
   new MutationObserver(syncLang).observe(body, { attributes: true, attributeFilter: ['class'] });
   syncLang();
+
+  // Keep the page in step with the saved choice: first visit follows the browser,
+  // and Back/Forward or another tab may have changed it since this page loaded.
+  function applySaved() {
+    const saved = localStorage.getItem('lang') || (navigator.language.startsWith('ko') ? 'kr' : 'en');
+    if ((saved === 'kr') !== body.classList.contains('is-kr')) window.toggleLang();
+  }
+  applySaved();
+  window.addEventListener('pageshow', applySaved);
+  window.addEventListener('storage', applySaved);
 
   document.querySelectorAll('.nav-links a.active').forEach((a) => a.setAttribute('aria-current', 'page'));
 
