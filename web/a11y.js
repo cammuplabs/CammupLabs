@@ -12,7 +12,7 @@
   body.prepend(skip);
 
   const titles = {
-    'index.html': '질문의 기술을 만듭니다', 'about.html': '회사소개', 'vision.html': '비전',
+    'index.html': '더 많은 말보다, 더 깊은 대화를', 'about.html': '회사소개', 'vision.html': '비전',
     'products.html': '제품', 'contact.html': '문의하기',
   };
   const page = location.pathname.split('/').pop() || 'index.html';
