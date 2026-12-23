@@ -306,7 +306,7 @@
     #popup-close { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); border-radius: 50%; width: 28px; height: 28px; cursor: pointer; font-size: 14px; color: rgba(255,255,255,0.8); line-height: 1; display: flex; align-items: center; justify-content: center; transition: all 0.15s; }
     #popup-close:hover { background: rgba(255,255,255,0.28); color: #fff; }
     #popup-body { padding: 20px 24px; overflow-y: auto; font-size: 14px; color: rgba(255,255,255,0.85); line-height: 1.85; white-space: pre-line; }
-    #popup-ft { padding: 16px 24px 22px; border-top: 1px solid rgba(255,255,255,0.18); }
+    #popup-ft { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px 24px 22px; border-top: 1px solid rgba(255,255,255,0.18); }
 
     /* ── LANG ── */
     .kr { display: none; }
@@ -390,7 +390,7 @@
     <div id="popup-body"></div>
     <div id="popup-ft">
       <a id="popup-cta" href="#" class="btn-dark" style="display:inline-block;text-decoration:none;">View full page →</a>
-      <a id="popup-web" href="https://talkbingo.app/" target="_blank" rel="noopener" class="btn-dark" style="display:none;text-decoration:none;margin-left:8px;"></a>
+      <a id="popup-web" href="https://talkbingo.app/" target="_blank" rel="noopener" class="btn-dark" style="display:none;text-decoration:none;"></a>
     </div>
   </div>
 </div>
@@ -430,12 +430,12 @@
     <div class="co-addr en">
       <address>Cammup Labs Ltd. · 1025 King Street East, Unit 107 (#3109), Cambridge, ON N3H 3P5, Canada</address>
       <address>CAMMUP Co., Ltd. · Room 441, 3F, 206 Jinnam-ro, Nam-gu, Busan, Korea</address>
-      <a href="mailto:contact@cammuplabs.com">contact@cammuplabs.com</a>
+      <a href="mailto:support@cammuplabs.com">support@cammuplabs.com</a>
     </div>
     <div class="co-addr kr">
       <address>Cammup Labs Ltd. · 1025 King Street East, Unit 107 (#3109), Cambridge, ON N3H 3P5, Canada</address>
       <address>(주)캠업 · 부산광역시 남구 진남로 206, 3층 441호</address>
-      <a href="mailto:contact@cammuplabs.com">contact@cammuplabs.com</a>
+      <a href="mailto:support@cammuplabs.com">support@cammuplabs.com</a>
     </div>
 </footer>
 
@@ -445,19 +445,19 @@
 // ─── POPUP DATA ───────────────────────────────────────────────────
 const POPUPS = [
   { id:'problem', url:'about.html#problem',
-    en:{ label:'The Problem', title:'We have more ways to communicate than ever, yet many of us still feel alone.',
-         body:'In Canada, 13% of people aged 15 and older say they feel lonely “always or often.” Among those aged 15 to 24, it was 17% in 2024.\n(Canadian Mental Health Association, 2026)\n\nMany social platforms are built around likes and views. That can make it harder to have an honest conversation.\n\nCAMMUPLABS makes games that give people an easy way to start one.',
-         cta:'Read more →' },
-    kr:{ label:'문제 정의', title:'소통 창구는 넘쳐나지만, 진심을 나눌 공간이 없습니다.',
-         body:'하루에도 수십 개의 콘텐츠를 올리고, 수백 개의 메시지를 보냅니다.\n그런데 마지막으로 누군가에게 진심을 털어놓은 게 언제였나요?\n\n보여지는 플랫폼에서 진심을 꺼내면 비교당하고 평가받습니다.\n그래서 사람들은 \'보기 좋은 이야기\'만 공유하게 됩니다.\n\n소통이 많아질수록, 진심은 더 깊은 곳에 숨습니다.\nCAMMUPLABS는 그 진심을 꺼낼 수 있는 구조를 만듭니다.',
-         cta:'전체 분석 보기 →' }
+    en:{ label:'Why We Started', title:'It started with a mother and her son.',
+         body:'As my son grew up, he talked to me less and less. The more I tried to start a conversation, the faster it seemed to end.\n\nI wished there was something between us that could ask a good question for me and lighten the mood.\n\nThat is how CAMMUPLABS began.\n\n— Anna An, Founder',
+         cta:'Read our story →' },
+    kr:{ label:'시작한 이유', title:'엄마와 아들의 대화에서 시작했습니다.',
+         body:'아들은 자라면서 점점 말이 줄었습니다. 제가 말을 걸수록 대화는 오히려 더 빨리 끊기는 것 같았습니다.\n\n우리 사이에 저 대신 좋은 질문을 던져 분위기를 풀어 주는 무언가가 있으면 좋겠다고 생각했습니다.\n\nCAMMUPLABS는 그렇게 시작됐습니다.\n\n— Anna An, 창업자',
+         cta:'창업 이야기 보기 →' }
   },
   { id:'thesis', url:'about.html#thesis',
     en:{ label:'Our Hypothesis', title:'A good question helps people open up.',
-         body:'In 1997, psychologist Arthur Aron and his colleagues found that strangers felt closer after taking turns answering 36 increasingly personal questions.\n\nIn 2017, Harvard researchers found that people who ask more questions, especially follow-up questions, are better liked by the people they talk to.\n\nWe use findings like these to guide how we design our games for friends, families, and classrooms.',
+         body:'On a talk show, one good question can put a guest at ease. We believe the same can happen between a parent and a child, among friends, or in a classroom.\n\nResearch points the same way. In 1997, psychologist Arthur Aron and his colleagues found that strangers felt closer after taking turns answering 36 increasingly personal questions.\n\nIn 2017, Harvard researchers found that people who ask more questions, especially follow-up questions, are better liked by the people they talk to.',
          cta:'See the research →' },
     kr:{ label:'우리의 가설', title:'좋은 질문은 사람의 마음을 엽니다.',
-         body:'1997년 심리학자 아서 아론의 연구에서, 점점 깊어지는 36개의 질문에 번갈아 답한 낯선 사람들은 서로를 더 가깝게 느꼈습니다.\n\n2017년 하버드 연구에서는 질문을 많이 하는 사람, 특히 후속 질문을 하는 사람이 대화 상대에게 더 호감을 얻었습니다.\n\n우리는 이런 연구를 참고해 친구, 가족, 교실을 위한 게임을 설계합니다.',
+         body:'토크쇼에서는 좋은 질문 하나가 출연자의 긴장을 풀어 줍니다. 우리는 부모와 자녀, 친구, 교실에서도 같은 일이 일어날 수 있다고 믿습니다.\n\n연구 결과도 비슷합니다. 1997년 심리학자 아서 아론의 연구에서, 점점 깊어지는 36개의 질문에 번갈아 답한 낯선 사람들은 서로를 더 가깝게 느꼈습니다.\n\n2017년 하버드 연구에서는 질문을 많이 하는 사람, 특히 후속 질문을 하는 사람이 대화 상대에게 더 호감을 얻었습니다.',
          cta:'우리의 가설 보기 →' }
   },
   { id:'roadmap', url:'vision.html#roadmap',
@@ -478,10 +478,10 @@ const POPUPS = [
   },
   { id:'nowlive', url:'products.html#talkbingo',
     en:{ label:'Live Now', title:'TalkBingo 2.0 is here.',
-         body:'It’s free to start on iOS and Android, or you can play on the web with nothing to install.\n\nUp to 5 people answer the same question. Match the group’s answer to win the square, and be the first to complete a line.\n\nNext up is emphago, our classroom debate game for North America. An early version is open to the public at emphago.ca.',
+         body:'My son found the first version boring. He liked 2.0 much more: he could play with more friends, and the questions were better.\n\nUp to 5 people answer the same question together. It’s free to start on iOS and Android, or you can play on the web with nothing to install.\n\nNext up is emphago, for classrooms in North America. An early version is open to the public at emphago.ca.\n\n— Anna An, Founder',
          cta:'See the products →', web:'Play on web →' },
     kr:{ label:'지금 출시', title:'TalkBingo 2.0이 나왔습니다.',
-         body:'iOS와 Android에서 무료로 시작하거나, 설치 없이 웹에서 바로 플레이하세요.\n\n최대 5명이 같은 질문에 답하고, 같은 답을 고르면 칸을 얻습니다. 먼저 줄을 완성하면 승리!\n\n다음은 북미 교실을 위한 토론 게임 emphago입니다. 초기 버전을 emphago.ca에 공개했습니다.',
+         body:'아들은 첫 버전을 재미없어했습니다. 하지만 2.0은 더 많은 친구와 함께할 수 있고 질문도 좋아졌다며 좋아했습니다.\n\n최대 5명이 같은 질문에 함께 답합니다. iOS와 Android에서 무료로 시작하거나, 설치 없이 웹에서 바로 플레이하세요.\n\n다음은 북미 교실을 위한 emphago입니다. 초기 버전을 emphago.ca에 공개했습니다.\n\n— Anna An, 창업자',
          cta:'제품 보기 →', web:'웹에서 바로 플레이 →' }
   }
 ];
