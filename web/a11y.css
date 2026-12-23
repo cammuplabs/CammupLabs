@@ -1,0 +1,30 @@
+/* Shared accessibility layer. Loaded after each page's own styles. */
+.skip-link {
+  position: fixed; left: 16px; top: -100px; z-index: 300;
+  padding: 12px 20px; border-radius: 12px; background: #211C19; color: #fff;
+  font-size: 14px; font-weight: 600; text-decoration: none;
+}
+.skip-link:focus { top: 12px; }
+main:focus, #popup-panel:focus { outline: none; }
+a:focus-visible, button:focus-visible, [tabindex="0"]:focus-visible {
+  outline: 3px solid #D60044; outline-offset: 3px;
+}
+#mobile-menu a:focus-visible, .sec-product a.btn-dark:focus-visible, #popup-panel :focus-visible { outline-color: #FF6B96; }
+
+/* Keep the closed mobile menu out of the tab order */
+#mobile-menu:not(.open) { visibility: hidden; }
+#mobile-menu { transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s; }
+#popup-overlay:not(.open) { visibility: hidden; }
+
+/* Text contrast (WCAG AA) */
+.nav-links a { opacity: 0.72; }
+.nav-links a:hover, .nav-links a.active { opacity: 1; }
+.footer-copy, .footer-tag, .stat-src { color: #6B6159; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

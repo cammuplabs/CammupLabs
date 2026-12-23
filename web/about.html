@@ -126,7 +126,7 @@
     .pg-hero-inner { max-width: 1440px; margin: 0 auto; padding: 0 80px; position: relative; z-index: 1; }
     .pg-tag {
       font-size: 11px; font-weight: 700; letter-spacing: 0.12em;
-      text-transform: uppercase; color: var(--pink); margin-bottom: 24px;
+      text-transform: uppercase; color: #D60044; margin-bottom: 24px;
     }
     .pg-hl {
       font-family: 'Anta', 'Alexandria', sans-serif;
@@ -148,7 +148,7 @@
     .prob-left { flex: 1; max-width: 420px; }
     .sec-tag {
       font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
-      text-transform: uppercase; color: var(--pink); margin-bottom: 20px;
+      text-transform: uppercase; color: #D60044; margin-bottom: 20px;
     }
     .sec-hl {
       font-family: 'Anta', 'Alexandria', sans-serif;
@@ -177,9 +177,9 @@
       background: var(--ink);
     }
     .sec-thesis-inner { max-width: 1440px; margin: 0 auto; padding: 0 80px; text-align: center; }
-    .sec-thesis .sec-tag { color: var(--pink); }
+    .sec-thesis .sec-tag { color: #FF3D75; }
     .sec-thesis .sec-hl { color: white; margin-bottom: 16px; }
-    .sec-thesis-sub { font-size: 17px; color: rgba(255,255,255,0.48); margin-bottom: 64px; max-width: 560px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+    .sec-thesis-sub { font-size: 17px; color: rgba(255,255,255,0.62); margin-bottom: 64px; max-width: 560px; margin-left: auto; margin-right: auto; line-height: 1.6; }
     .pillars { display: flex; gap: 24px; margin-bottom: 56px; }
     .pillar {
       flex: 1; padding: 28px 24px;
@@ -188,8 +188,8 @@
     }
     .pillar-n { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; color: var(--pink); margin-bottom: 16px; }
     .pillar-title { font-size: 18px; font-weight: 600; color: white; margin-bottom: 8px; line-height: 1.3; }
-    .pillar-body { font-size: 13px; color: rgba(255,255,255,0.48); line-height: 1.7; }
-    .thesis-ft { font-size: 14px; color: rgba(255,255,255,0.32); max-width: 560px; margin: 0 auto; line-height: 1.8; }
+    .pillar-body { font-size: 13px; color: rgba(255,255,255,0.62); line-height: 1.7; }
+    .thesis-ft { font-size: 14px; color: rgba(255,255,255,0.62); max-width: 560px; margin: 0 auto; line-height: 1.8; }
 
     /* ── COMPANY ── */
     .sec-company {
@@ -279,13 +279,14 @@
     }
     .kr { font-family: 'EliceDigitalBaeum', sans-serif; }
   </style>
+  <link rel="stylesheet" href="a11y.css">
 </head>
 <body>
 
 <!-- ══ NAV ══════════════════════════════════════════════════════════ -->
 <header id="nav">
   <div id="nav-inner">
-    <a href="index.html" class="nav-logo">
+    <a href="index.html" class="nav-logo" aria-label="CAMMUPLABS home">
       <svg width="120" height="24" viewBox="0 0 45 16" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M30.0352 12.6973C30.0352 13.0135 30.1409 13.2833 30.3516 13.5059C30.5663 13.7284 30.8224 13.8397 31.1191 13.8398H34.7871C35.0957 13.8398 35.3574 13.7285 35.5723 13.5059C35.791 13.2832 35.9004 13.0137 35.9004 12.6973V0H37.1309V7.0957H41.9951C42.3115 7.09569 42.5811 6.99022 42.8037 6.7793C43.0262 6.56449 43.1377 6.3085 43.1377 6.01172V2.34375C43.1376 2.0353 43.0263 1.77336 42.8037 1.55859C42.5811 1.33995 42.3114 1.23049 41.9951 1.23047H37.6299V0H41.9951C42.4326 1.22583e-05 42.8311 0.105517 43.1904 0.316406C43.5497 0.527301 43.8369 0.810647 44.0518 1.16602C44.2665 1.51749 44.374 1.91029 44.374 2.34375V6.0293C44.374 6.45106 44.2665 6.83797 44.0518 7.18945C43.837 7.53704 43.5497 7.81447 43.1904 8.02148C42.8311 8.2285 42.4326 8.33202 41.9951 8.33203H37.1309V12.6973C37.1309 13.1347 37.0254 13.5332 36.8145 13.8926C36.6035 14.252 36.3203 14.5391 35.9648 14.7539C35.6133 14.9687 35.2206 15.0762 34.7871 15.0762H31.1016C30.6799 15.0761 30.2928 14.9687 29.9414 14.7539C29.594 14.5391 29.3163 14.2518 29.1094 13.8926C28.9025 13.5333 28.7988 13.1346 28.7988 12.6973V0H30.0352V12.6973Z" fill="currentColor"/>
         <path d="M6.74414 1.23047H2.37891C2.06264 1.23054 1.79289 1.33992 1.57031 1.55859C1.34774 1.77336 1.23641 2.0353 1.23633 2.34375V6.01172C1.23633 6.30844 1.34788 6.56452 1.57031 6.7793C1.79289 6.99016 2.06264 7.09563 2.37891 7.0957H7.18652L9.72656 0H11.2676L13.8066 7.09277H14.25V0H15.3809L18.0703 3.28711L20.7598 0H21.7891L24.4785 3.28711L27.168 0H28.2988V8.33203H27.0625V2.10352L24.9941 4.61133H23.9688L21.8945 2.10352V8.33203H20.6543V2.10352L18.5859 4.61133H17.5605L15.4863 2.10352V8.33203H12.9316L10.5 1.61719L8.0625 8.33203H2.37891C1.94153 8.33198 1.54288 8.22847 1.18359 8.02148C0.824399 7.81448 0.537032 7.53698 0.322266 7.18945C0.10758 6.83799 0 6.45102 0 6.0293V2.34375C5.57728e-05 1.91029 0.107478 1.51749 0.322266 1.16602C0.537084 0.810626 0.824297 0.527317 1.18359 0.316406C1.54288 0.10552 1.94153 5.14806e-05 2.37891 0H6.74414V1.23047Z" fill="currentColor"/>
@@ -323,7 +324,7 @@
 </div>
 
 <!-- ══ PAGE ══════════════════════════════════════════════════════════ -->
-<div class="page-body">
+<main id="main" class="page-body" tabindex="-1">
 
   <!-- Hero -->
   <section class="pg-hero">
@@ -477,11 +478,13 @@
             <span class="en"><strong>Milestones</strong><br>
             Jun 2024 — CAMMUP Korea incorporated<br>
             Feb 2026 — TalkBingo launched on iOS &amp; Android<br>
-            May 2026 — CAMMUPLABS Ltd. incorporated in Canada</span>
+            May 2026 — CAMMUPLABS Ltd. incorporated in Canada<br>
+            Dec 2026 — TalkBingo 2.0 released</span>
             <span class="kr"><strong>연혁</strong><br>
             2024년 06월 — 한국 CAMMUP 법인 설립<br>
             2026년 02월 — TalkBingo 앱 런칭 (iOS &amp; Android)<br>
-            2026년 05월 — 캐나다 CAMMUPLABS Ltd. 설립</span>
+            2026년 05월 — 캐나다 CAMMUPLABS Ltd. 설립<br>
+            2026년 12월 — TalkBingo 2.0 출시</span>
           </p>
         </div>
       </div>
@@ -495,6 +498,8 @@
       </div>
     </div>
   </section>
+
+</main>
 
   <!-- Footer -->
   <footer>
@@ -512,8 +517,7 @@
       </div>
     </div>
   </footer>
-
-</div><!-- end page-body -->
+<!-- end page-body -->
 
 <script>
 let isKr = localStorage.getItem('lang') === 'kr';
@@ -544,5 +548,6 @@ document.addEventListener('click', e => {
   }
 });
 </script>
+<script src="a11y.js"></script>
 </body>
 </html>

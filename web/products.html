@@ -120,7 +120,7 @@
     .pg-hero-inner { max-width: 1440px; margin: 0 auto; padding: 0 80px; position: relative; z-index: 1; }
     .pg-tag {
       font-size: 11px; font-weight: 700; letter-spacing: 0.12em;
-      text-transform: uppercase; color: var(--pink); margin-bottom: 24px;
+      text-transform: uppercase; color: #D60044; margin-bottom: 24px;
     }
     .pg-hl {
       font-family: 'Anta', 'Alexandria', sans-serif;
@@ -133,11 +133,11 @@
     /* Product sections */
     .sec-product { padding: 80px 0; background: var(--ink); }
     .sec-product-inner { max-width: 1440px; margin: 0 auto; padding: 0 80px; }
-    .sec-product .sec-tag { color: var(--pink); }
+    .sec-product .sec-tag { color: #FF3D75; }
 
     .sec-tag {
       font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
-      text-transform: uppercase; color: var(--pink); margin-bottom: 20px;
+      text-transform: uppercase; color: #D60044; margin-bottom: 20px;
     }
 
     /* Large product card */
@@ -169,8 +169,8 @@
       padding: 40px 56px 40px 24px; overflow: hidden;
     }
     .prod-screenshot {
-      width: 200px; display: block;
-      border-radius: 32px;
+      width: 200px; height: auto; display: block;
+      border-radius: 20px;
       box-shadow: 0 8px 24px rgba(0,0,0,0.16), 0 2px 6px rgba(0,0,0,0.08);
     }
     .prod-tags { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
@@ -189,7 +189,7 @@
     .prod-desc { font-size: 16px; color: var(--muted); line-height: 1.8; max-width: 600px; margin-bottom: 32px; }
     .prod-features { display: flex; gap: 32px; flex-wrap: wrap; margin-bottom: 32px; }
     .prod-feat { }
-    .prod-feat-label { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pink); margin-bottom: 4px; }
+    .prod-feat-label { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #D60044; margin-bottom: 4px; }
     .prod-feat-val { font-size: 14px; color: var(--ink); font-weight: 500; }
     .prod-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
     .btn-dark {
@@ -208,13 +208,13 @@
     /* Coming next section */
     .sec-coming { padding: 80px 0; background: var(--ink); }
     .sec-coming-inner { max-width: 1440px; margin: 0 auto; padding: 0 80px; }
-    .sec-coming .sec-tag { color: var(--pink); }
+    .sec-coming .sec-tag { color: #D60044; }
     .sec-coming-hl {
       font-family: 'Anta', 'Alexandria', sans-serif;
       font-size: clamp(28px, 3.2vw, 48px); font-weight: 400;
       line-height: 1.1; letter-spacing: -0.01em; color: white; margin-bottom: 16px;
     }
-    .sec-coming-sub { font-size: 16px; color: rgba(255,255,255,0.42); max-width: 560px; line-height: 1.7; margin-bottom: 40px; }
+    .sec-coming-sub { font-size: 16px; color: rgba(255,255,255,0.62); max-width: 560px; line-height: 1.7; margin-bottom: 40px; }
     /* Coming card — full-width sage card matching prod-card-large style */
     .coming-card {
       display: flex; align-items: stretch; overflow: hidden;
@@ -226,7 +226,7 @@
     .coming-card-body { padding: 48px 52px; flex: 1; display: flex; flex-direction: column; gap: 0; }
     .coming-card-top { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
     .coming-card-dot { width: 8px; height: 8px; border-radius: 50%; background: #8FA48F; flex-shrink: 0; }
-    .coming-card-yr { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.35); }
+    .coming-card-yr { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.62); }
     .coming-card-badge {
       padding: 4px 12px; border-radius: 100px; font-size: 10px; font-weight: 700;
       letter-spacing: 0.06em; text-transform: uppercase;
@@ -237,7 +237,7 @@
       font-size: clamp(28px, 3vw, 44px); font-weight: 400;
       color: white; line-height: 1.1; margin-bottom: 16px;
     }
-    .coming-card-desc { font-size: 16px; color: rgba(255,255,255,0.5); max-width: 600px; line-height: 1.8; }
+    .coming-card-desc { font-size: 16px; color: rgba(255,255,255,0.62); max-width: 600px; line-height: 1.8; }
 
     /* Footer */
     footer { padding: 40px 0; background: var(--cream); border-top: 1px solid var(--border); }
@@ -297,13 +297,14 @@
     }
     .kr { font-family: 'EliceDigitalBaeum', sans-serif; }
   </style>
+  <link rel="stylesheet" href="a11y.css">
 </head>
 <body>
 
 <!-- ══ NAV ══════════════════════════════════════════════════════════ -->
 <header id="nav">
   <div id="nav-inner">
-    <a href="index.html" class="nav-logo">
+    <a href="index.html" class="nav-logo" aria-label="CAMMUPLABS home">
       <svg width="120" height="24" viewBox="0 0 45 16" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M30.0352 12.6973C30.0352 13.0135 30.1409 13.2833 30.3516 13.5059C30.5663 13.7284 30.8224 13.8397 31.1191 13.8398H34.7871C35.0957 13.8398 35.3574 13.7285 35.5723 13.5059C35.791 13.2832 35.9004 13.0137 35.9004 12.6973V0H37.1309V7.0957H41.9951C42.3115 7.09569 42.5811 6.99022 42.8037 6.7793C43.0262 6.56449 43.1377 6.3085 43.1377 6.01172V2.34375C43.1376 2.0353 43.0263 1.77336 42.8037 1.55859C42.5811 1.33995 42.3114 1.23049 41.9951 1.23047H37.6299V0H41.9951C42.4326 1.22583e-05 42.8311 0.105517 43.1904 0.316406C43.5497 0.527301 43.8369 0.810647 44.0518 1.16602C44.2665 1.51749 44.374 1.91029 44.374 2.34375V6.0293C44.374 6.45106 44.2665 6.83797 44.0518 7.18945C43.837 7.53704 43.5497 7.81447 43.1904 8.02148C42.8311 8.2285 42.4326 8.33202 41.9951 8.33203H37.1309V12.6973C37.1309 13.1347 37.0254 13.5332 36.8145 13.8926C36.6035 14.252 36.3203 14.5391 35.9648 14.7539C35.6133 14.9687 35.2206 15.0762 34.7871 15.0762H31.1016C30.6799 15.0761 30.2928 14.9687 29.9414 14.7539C29.594 14.5391 29.3163 14.2518 29.1094 13.8926C28.9025 13.5333 28.7988 13.1346 28.7988 12.6973V0H30.0352V12.6973Z" fill="currentColor"/>
         <path d="M6.74414 1.23047H2.37891C2.06264 1.23054 1.79289 1.33992 1.57031 1.55859C1.34774 1.77336 1.23641 2.0353 1.23633 2.34375V6.01172C1.23633 6.30844 1.34788 6.56452 1.57031 6.7793C1.79289 6.99016 2.06264 7.09563 2.37891 7.0957H7.18652L9.72656 0H11.2676L13.8066 7.09277H14.25V0H15.3809L18.0703 3.28711L20.7598 0H21.7891L24.4785 3.28711L27.168 0H28.2988V8.33203H27.0625V2.10352L24.9941 4.61133H23.9688L21.8945 2.10352V8.33203H20.6543V2.10352L18.5859 4.61133H17.5605L15.4863 2.10352V8.33203H12.9316L10.5 1.61719L8.0625 8.33203H2.37891C1.94153 8.33198 1.54288 8.22847 1.18359 8.02148C0.824399 7.81448 0.537032 7.53698 0.322266 7.18945C0.10758 6.83799 0 6.45102 0 6.0293V2.34375C5.57728e-05 1.91029 0.107478 1.51749 0.322266 1.16602C0.537084 0.810626 0.824297 0.527317 1.18359 0.316406C1.54288 0.10552 1.94153 5.14806e-05 2.37891 0H6.74414V1.23047Z" fill="currentColor"/>
@@ -341,7 +342,7 @@
 </div>
 
 <!-- ══ PAGE ══════════════════════════════════════════════════════════ -->
-<div class="page-body">
+<main id="main" class="page-body" tabindex="-1">
 
   <!-- Hero -->
   <section class="pg-hero">
@@ -368,12 +369,12 @@
           <div class="prod-tags">
             <span class="prod-tag">B2C</span>
             <span class="prod-tag live-tag"><span class="en">LIVE</span><span class="kr">출시</span></span>
-            <span class="prod-tag"><span class="en">iOS &amp; Android</span><span class="kr">iOS &amp; 안드로이드</span></span>
+            <span class="prod-tag"><span class="en">iOS · Android · Web</span><span class="kr">iOS · 안드로이드 · 웹</span></span>
           </div>
-          <div class="prod-name">TalkBingo</div>
+          <h2 class="prod-name">TalkBingo</h2>
           <p class="prod-desc">
-            <span class="en">Your choice reveals more than you think. Whether you pick A or B isn't just preference — it's a window into how you think, what you value, and who you are. TalkBingo combines three things in one: a balance game, a truth game, and a bingo board. The AI generates question cards tailored to your relationship — couples, family, friends, or strangers. Empathize with your partner's answer and the bingo fills. The game is just the excuse. The real thing is the conversation that follows when you ask: "why did you choose that?" Where social media shows only curated highlights and messaging apps leave read receipts, TalkBingo opens a space for the conversations that have been waiting.</span>
-            <span class="kr">선택 하나가 상대의 진심을 드러냅니다. "A와 B 중 무엇을 고르느냐"는 단순한 취향이 아니라 그 사람의 가치관과 이야기를 꺼내는 열쇠입니다. 톡빙고는 세 가지가 하나로 결합된 게임입니다 — 밸런스 게임, 진실 게임, 그리고 빙고판. AI가 가족·연인·친구 관계에 맞는 질문 카드를 제안하고, 상대의 답에 공감할수록 빙고가 완성됩니다. 게임은 핑계입니다. 선택 뒤의 이유를 묻는 그 순간이 진짜 대화의 시작입니다. SNS에서는 보기 좋은 사진만, 카톡에서는 읽음만 남기던 관계에서 — 몇 분 만에 미뤄뒀던 대화를 꺼낼 수 있습니다.</span>
+            <span class="en">TalkBingo 2.0 is party bingo built on would-you-rather questions. Up to 5 people join with a QR code and answer the same question at once. Pick the same answer to win a square, and finish a line first to win. Mini-games win back locked squares, and live voice chat keeps everyone talking. Choose a public question pack or make your own. The game is just the excuse. The real thing is the conversation that starts when someone asks, “why did you choose that?”</span>
+            <span class="kr">톡빙고 2.0은 밸런스 게임 질문으로 즐기는 파티 빙고입니다. 최대 5명이 QR 코드로 모여 같은 질문에 동시에 답합니다. 같은 답을 고르면 칸을 얻고, 먼저 줄을 완성하면 승리합니다. 미니게임으로 잠긴 칸을 되찾고, 음성 대화로 함께 떠들 수 있습니다. 공개 질문 팩을 고르거나 직접 만들어 보세요. 게임은 핑계입니다. “왜 그걸 골랐어?”라고 묻는 순간 진짜 대화가 시작됩니다.</span>
           </p>
           <div class="prod-features">
             <div class="prod-feat">
@@ -386,7 +387,11 @@
             </div>
             <div class="prod-feat">
               <div class="prod-feat-label"><span class="en">Platforms</span><span class="kr">플랫폼</span></div>
-              <div class="prod-feat-val">iOS · Android</div>
+              <div class="prod-feat-val">iOS · Android · Web</div>
+            </div>
+            <div class="prod-feat">
+              <div class="prod-feat-label"><span class="en">Players</span><span class="kr">인원</span></div>
+              <div class="prod-feat-val"><span class="en">Up to 5</span><span class="kr">최대 5명</span></div>
             </div>
           </div>
           <div class="prod-actions">
@@ -399,13 +404,14 @@
               <span class="kr">Google Play →</span>
             </a>
             <a href="https://talkbingo.app/?ctx=company" target="_blank" rel="noopener" class="btn-ghost">
-              <span class="en">Try on Web →</span>
-              <span class="kr">웹에서 시작하기 →</span>
+              <span class="en">Play on web, no install →</span>
+              <span class="kr">설치 없이 웹에서 플레이 →</span>
             </a>
           </div>
         </div>
         <div class="prod-card-visual">
-          <img src="images/talkbingo-screenshot.png" alt="TalkBingo app screenshot" class="prod-screenshot">
+          <img src="images/talkbingo-2-en.jpg" alt="TalkBingo 2.0 game screen: three players around a 4 by 4 bingo board" class="prod-screenshot en" width="594" height="1259">
+          <img src="images/talkbingo-2-kr.jpg" alt="TalkBingo 2.0 게임 화면: 세 명이 함께하는 4×4 빙고판" class="prod-screenshot kr" width="594" height="1259">
         </div>
       </div>
     </div>
@@ -423,7 +429,7 @@
             <span class="prod-tag">Education</span>
             <span class="prod-tag dev-tag"><span class="en">IN DEVELOPMENT</span><span class="kr">개발중</span></span>
           </div>
-          <div class="prod-name"><span class="en">Classroom Debate Platform</span><span class="kr">교실 토론 플랫폼</span></div>
+          <h2 class="prod-name"><span class="en">Classroom Debate Platform</span><span class="kr">교실 토론 플랫폼</span></h2>
           <p class="prod-desc">
             <span class="en">Conventional debate rewards the strongest argument. Students listen for weaknesses to rebut, not perspectives to understand. CAMMUPLABS' classroom platform changes the incentive structure: bingo cells fill when the audience empathizes with your position. Winning requires being understood. The AI generates subject-specific question cards calibrated to topic and grade level. Teachers set the parameters; any educator — science teacher, substitute, first-year hire — can run a structured debate without specialist training. Game-based learning meta-analysis reports effect size g = 0.782 (Zeng et al., 2024, BJET). Launching 2027.</span>
             <span class="kr">전통 토론의 규칙은 '이기는 것'입니다. 학생들은 상대 의견을 듣는 대신 반박할 구멍을 찾습니다. CAMMUPLABS의 토론은 규칙이 다릅니다 — 빙고 셀은 '청중의 공감'으로 채워집니다. 이기려면 상대를 설득해야 하고, 설득하려면 상대의 관점을 먼저 이해해야 합니다. AI가 주제별 질문 카드를 생성하고, 교사는 주제와 난이도만 설정합니다. 과학 교사도, 신임 교사도 토론 전문가 없이 이 수업을 운영할 수 있습니다.</span>
@@ -447,10 +453,10 @@
             </div>
           </div>
           <div class="prod-actions">
-            <a href="#" class="btn-dark" style="opacity:0.45;pointer-events:none;cursor:default;">
+            <span class="btn-dark" style="opacity:0.55;cursor:default;">
               <span class="en">Website Coming 2027</span>
               <span class="kr">웹사이트 준비중 · 2027</span>
-            </a>
+            </span>
             <a href="mailto:contact@cammuplabs.com?subject=School%20Inquiry%20%E2%80%94%20Classroom%20Debate%20Platform" class="btn-ghost">
               <span class="en">School inquiry →</span>
               <span class="kr">학교 도입 문의 →</span>
@@ -472,7 +478,7 @@
             <span class="prod-tag">B2B</span>
             <span class="prod-tag rnd-tag"><span class="en">R&amp;D</span><span class="kr">기획중</span></span>
           </div>
-          <div class="prod-name"><span class="en">Community Hardware</span><span class="kr">커뮤니티 하드웨어</span></div>
+          <h2 class="prod-name"><span class="en">Community Hardware</span><span class="kr">커뮤니티 하드웨어</span></h2>
           <p class="prod-desc">
             <span class="en">68,000 senior centers and a ₩451.3B ($340M USD) government loneliness budget in Seoul alone — with no scalable deployment tool. The question engine moves into physical space: hardware installed in the public spaces where generations meet but rarely talk.</span>
             <span class="kr">전국 68,000개 경로당과 서울시 5년간 4,513억 원 외로움 해소 예산이 있는 시장입니다. 질문 기술을 물리적 공간으로 확장합니다 — 경로당, 도서관, 지역사회 센터에 배치되는 대화의 인프라.</span>
@@ -496,6 +502,8 @@
     </div>
   </section>
 
+</main>
+
   <!-- Footer -->
   <footer>
     <div class="footer-inner">
@@ -513,7 +521,6 @@
     </div>
   </footer>
 
-</div>
 
 <script>
 let isKr = localStorage.getItem('lang') === 'kr';
@@ -544,5 +551,6 @@ document.addEventListener('click', e => {
   }
 });
 </script>
+<script src="a11y.js"></script>
 </body>
 </html>
